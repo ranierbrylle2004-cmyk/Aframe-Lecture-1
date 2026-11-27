@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rotation in A-Frame</title>
+    <script src="https://aframe.io/releases/1.4.2/aframe.min.js"></script>
+</head>
+<body>
+    <a-scene>
+        <a-box color="#689F38"
+               width="8"
+               height="4.5"
+               depth="0.2"
+               position="0 3 -7"
+               rotation="0 0 0">
+
+            <a-circle color="#333333"
+                      side="double"
+                      position="2 0 0.11"
+                      rotation="90 0 0">
+            </a-circle>
+
+        </a-box>
+
+        <a-circle color="#FFC107"
+                  side="double"
+                  position="-2 3 -6.89">
+        </a-circle>
+
+        <a-cylinder color="#616161"
+                    height="2"
+                    radius="2"
+                    segments-radial="6"
+                    open-ended="true"
+                    side="double"
+                    position="0 1 0"
+                    rotation="0 -90 90">
+        </a-cylinder>
+
+        <a-plane color="#7BC8A4" height="100" width="100" rotation="-90 0 0" position="0 0 0"></a-plane>
+        <a-sky color="#ECECEC"></a-sky>
+    </a-scene>
+</body>
+</html>

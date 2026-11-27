@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Breaking Primitives into Entities and Components</title>
+    <script src="https://aframe.io/releases/1.4.2/aframe.min.js"></script>
+</head>
+<body>
+    <a-scene>
+        <a-assets>
+            <img id="L10-img-BG" src="https://cdn.aframe.io/360-image-gallery-boilerplate/img/city.jpg">
+        </a-assets>
+
+        <a-box color="#AA0000"
+               height="1.5"
+               position="-1 0.5 -4">
+        </a-box>
+
+        <a-entity geometry="primitive: box; height: 1.5"
+                  material="shader: standard; color: #AA0000"
+                  position="1 0.5 -4">
+        </a-entity>
+
+        <a-entity geometry="primitive: cylinder;
+                          theta-length: 60;
+                          theta-start: -30;
+                          radius: 5;
+                          height: 2.25;
+                          open-ended: true"
+                  material="shader: flat;
+                            color: #FFFFFF;
+                            side: double;
+                            src: #L10-img-BG"
+                  position="0 2 -5"
+                  scale="1 1 1">
+        </a-entity>
+
+        <a-image src="#L10-img-BG" position="0 1.6 -11" scale="12 9 1"></a-image>
+
+        <a-plane color="#7BC8A4" height="100" width="100" rotation="-90 0 0" position="0 0 0"></a-plane>
+        <a-sky color="#ECECEC"></a-sky>
+    </a-scene>
+</body>
+</html>

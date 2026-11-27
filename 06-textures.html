@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Texturing and Materials in A-Frame</title>
+    <script src="https://aframe.io/releases/1.4.2/aframe.min.js"></script>
+</head>
+<body>
+    <a-scene>
+        <a-assets>
+            <img id="metal" src="https://cdn.aframe.io/360-image-gallery-boilerplate/img/arch.jpg">
+            <img id="brick" src="https://cdn.aframe.io/360-image-gallery-boilerplate/img/sechelt.jpg">
+        </a-assets>
+
+        <a-box color="#FFFFFF"
+               src="#metal"
+               roughness="0.5"
+               width="4"
+               height="4"
+               depth="4"
+               position="-2 1.5 -9"
+               scale="-1 1 1"
+               side="double"
+               repeat="2 2">
+        </a-box>
+
+        <a-box color="#FFFFFF"
+               src="#brick"
+               repeat="2 2"
+               roughness="0.9"
+               width="4"
+               height="4"
+               depth="4"
+               position="2 1.5 -9"
+               scale="-1 1 1"
+               side="double">
+        </a-box>
+
+        <a-sphere material="color: #0000AA; roughness: 0.2; shader: standard"
+                  radius="0.5"
+                  position="-2 1.5 -8">
+        </a-sphere>
+
+        <a-sphere material="color: #AA0000;
+                  roughness: 0.2;
+                  shader: flat;
+                  opacity: 0.5"
+                  radius="0.5"
+                  position="2 1.5 -8">
+        </a-sphere>
+
+        <a-plane color="#7BC8A4" height="100" width="100" rotation="-90 0 0" position="0 0 0"></a-plane>
+        <a-sky color="#ECECEC"></a-sky>
+    </a-scene>
+</body>
+</html>
